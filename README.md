@@ -1,123 +1,45 @@
-# 🚖 OLA Rides Data Analysis (July 2024)
+# 🚖 OLA Rides Data Analysis: July 2024 Operations
 
-> 📊 A data analytics project analyzing **100K+ ride bookings** to uncover operational trends, revenue insights, and customer behavior using SQL & Power BI.
+## 📌 Project Overview
+This data analytics project provides a deep-dive into **103,024 ride bookings** handled by OLA in July 2024. Using a combination of **SQL** for robust data processing and **Power BI** for high-impact visualization, the project uncovers operational bottlenecks, revenue distribution, and customer satisfaction metrics to drive business growth.
 
----
+## 🛠️ Technical Implementation
+* **Data Analysis:** SQL (Complex Aggregations and Conditional Logic)
+* **Data Visualization:** Power BI Desktop
+* **Dataset:** Comprehensive OLA bookings dataset with 100k+ records
 
-## 📌 📖 Project Overview
+## 📊 Business Key Performance Indicators (KPIs)
+* **Total Booking Volume:** 103,024 rides analyzed.
+* **Total Revenue (Booking Value):** ₹35 Million.
+* **Success Rate:** 62.09% of all bookings were successfully completed.
+* **Cancellations:** 28,933 bookings were lost due to cancellations.
 
-This project presents a comprehensive analysis of OLA ride-booking data for **July 2024**.  
-Using **SQL for data extraction** and **Power BI for visualization**, the project highlights:
+## 🧩 Dashboard Architecture
+The Power BI report is structured into five strategic layers:
+1.  **Executive Summary:** Overall booking health and daily ride volume trends.
+2.  **Vehicle Performance:** Comparative analysis of Prime Sedan, SUV, Mini, Auto, and E-Bikes.
+3.  **Revenue Analytics:** Payment method distribution and Top-Tier Customer identification.
+4.  **Cancellation Intelligence:** Granular breakdown of why drivers and customers cancel rides.
+5.  **Service Ratings:** Quality assessment based on driver and customer feedback loops.
 
-- 📈 Revenue performance  
-- 🚫 Cancellation patterns  
-- 🚗 Vehicle-wise trends  
-- ⭐ Customer & driver satisfaction  
+## 💡 Critical Business Insights
+* **Payment Trends:** Cash and UPI are the dominant payment modes, contributing the bulk of the ₹35M revenue.
+* **Driver Cancellations:** 35.49% of driver cancellations are due to "Personal & Car related issues".
+* **Customer Pain Points:** 30.24% of customers cancel because the "Driver is not moving towards the pickup location".
+* **Top Performers:** Prime Sedan leads in booking value (₹8.30M), while E-Bikes show high efficiency with a success value of ₹5.05M.
 
-👉 Goal: Provide **data-driven insights** to improve service efficiency and business decisions.
-
----
-
-## 🔗 🌐 Repository Link
-
-👉 **GitHub:**  
-https://github.com/yourusername/ola-data-analysis  
-
-> ⚠️ Replace this with your actual repository link
-
----
-
-## 🛠️ ⚙️ Tech Stack
-
-### 👨‍💻 Data Analysis
-- SQL (MySQL / PostgreSQL)
-
-### 📊 Visualization
-- Power BI
-
-### 📁 Data Source
-- Excel / CSV Dataset  
-- 100,000+ booking records  
+## 💻 SQL Query Highlights
+* Extraction of all **Successful Bookings** for performance auditing.
+* Calculation of **Average Ride Distance** across all vehicle types.
+* Identification of **Top 5 Loyal Customers** by ride volume.
+* Analysis of **UPI Payment** transactions and totals.
 
 ---
 
-## 📈 📊 Key Performance Indicators (KPIs)
-
-- 📦 **Total Bookings:** 103,024  
-- ✅ **Success Rate:** 62.09%  
-- 💰 **Total Revenue:** ₹35 Million  
-- 💳 **Top Payment Method:** Cash (followed by UPI)  
-- ⭐ **Average Ratings:** 3.9 – 4.0  
-
----
-
-## 📊 📂 Dashboard Breakdown
-
-The Power BI dashboard is divided into 5 key sections:
-
-1. 📌 **Overall View**
-   - Booking status distribution  
-   - Daily ride trends  
-
-2. 🚗 **Vehicle Type Analysis**
-   - Distance covered  
-   - Revenue per category (Prime Sedan, Mini, E-Bike)  
-
-3. 💰 **Revenue Insights**
-   - Payment methods  
-   - High-value customers  
-
-4. 🚫 **Cancellation Analysis**
-   - Driver vs Customer cancellations  
-   - Reasons behind cancellations  
-
-5. ⭐ **Ratings Analysis**
-   - Driver & customer ratings comparison  
-
----
-
-## 💻 📌 SQL Analysis Highlights
-
-- 💰 **Revenue Calculation**  
-  → Total revenue from successful rides  
-
-- 🚫 **Cancellation Insights**  
-  → Driver cancellations due to personal/car issues  
-
-- 👥 **Customer Loyalty**  
-  → Top 5 customers based on ride count  
-
-- 📏 **Service Metrics**  
-  → Average distance & ratings per vehicle type  
-
----
-
-## 🚀 📊 Key Insights
-
-- 🚫 **Driver Cancellations:**  
-  → 35.49% due to *personal & car-related issues*  
-
-- ⚡ **High Performing Segments:**  
-  → Auto & E-Bike contribute significantly to revenue  
-
-- 👤 **Customer Behavior:**  
-  → 30.24% cancellations due to *driver not moving to pickup*  
-
----
-
-## 🏆 📌 Project Highlights
-
-✔ End-to-End SQL + Power BI Project  
-✔ Real-world business problem analysis  
-✔ Data-driven decision making  
-✔ Portfolio-ready dashboard  
-
----
-
-## 👩‍💻 Author
-
-**Amritpal Kaur**  
-- 🎯 Aspiring Data Analyst  
-- 🛠️ Skills: SQL | Power BI | Data Visualization | Data Analysis  
+## 👤 Author
+**[Amritpal kaur]**
+* **Role:** Aspiring Data Analyst
+* **Specialization:** SQL | Power BI | Data Modeling | Business Intelligence
+* **Goal:** Leveraging data to solve complex operational challenges.
 
 ---
